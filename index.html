@@ -1,180 +1,728 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10283d">
-  <meta name="description" content="Property restoration and recovery services. Request help with water damage, flooding, fire and smoke damage, cleanup, and home repairs.">
+  <meta name="description" content="Professional property restoration, water damage, flood damage, fire and smoke restoration, cleanup and home repair services.">
   <title>Toronto Restoration | Property Restoration & Recovery</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
+
+  <style>
+    .top-contact {
+      display:flex;
+      align-items:center;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+    .top-contact a {
+      color:inherit;
+      text-decoration:none;
+      font-weight:700;
+    }
+    .header-phone {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border:1px solid rgba(255,255,255,.2);
+      border-radius:6px;
+      color:inherit;
+      text-decoration:none;
+      font-weight:700;
+      white-space:nowrap;
+    }
+    .service-photo {
+      width:100%;
+      height:175px;
+      object-fit:cover;
+      display:block;
+      border-radius:8px;
+      margin:12px 0 18px;
+    }
+    .gallery-grid img {
+      width:100%;
+      height:260px;
+      object-fit:cover;
+      display:block;
+    }
+    .gallery-grid figure {
+      overflow:hidden;
+      border-radius:8px;
+    }
+    .contact-details {
+      display:grid;
+      gap:15px;
+      margin-top:28px;
+    }
+    .contact-details a {
+      color:inherit;
+      text-decoration:none;
+      font-weight:700;
+    }
+    .call-button {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:14px 22px;
+      border-radius:5px;
+      background:#d5a75c;
+      color:#10283d;
+      font-weight:800;
+      text-decoration:none;
+    }
+    .service-card {
+      overflow:hidden;
+    }
+    .service-card h3 {
+      margin-top:10px;
+    }
+    @media(max-width:700px) {
+      .top-contact {
+        gap:8px;
+      }
+      .header-phone {
+        font-size:12px;
+        padding:8px;
+      }
+      .service-photo {
+        height:190px;
+      }
+      .gallery-grid img {
+        height:210px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
+  <!-- TOP ANNOUNCEMENT -->
   <div class="announcement">
     <div class="container announcement-inner">
       <span>Property Restoration & Recovery</span>
-      <a href="#request">Request service <span aria-hidden="true">→</span></a>
+      <div class="top-contact">
+        <a href="tel:61712345678">☎ 617-123-45678</a>
+        <a href="#request">Request Service →</a>
+      </div>
     </div>
   </div>
 
+  <!-- HEADER -->
   <header class="site-header">
     <div class="container nav-wrap">
+
       <a class="brand" href="#home" aria-label="Toronto Restoration home">
         <span class="brand-mark">TR</span>
-        <span class="brand-name">TORONTO <strong>RESTORATION</strong><small>PROPERTY CARE & RECOVERY</small></span>
+        <span class="brand-name">
+          TORONTO <strong>RESTORATION</strong>
+          <small>PROPERTY CARE & RECOVERY</small>
+        </span>
       </a>
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+
+      <button class="menu-toggle" id="menu-toggle" type="button"
+        aria-label="Open navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
+
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#process">Our Process</a>
         <a href="#gallery">Gallery</a>
-        <a class="nav-cta" href="#request">Request Service <span aria-hidden="true">↗</span></a>
+        <a href="#contact">Contact</a>
+        <a class="header-phone" href="tel:61712345678">☎ Call Now</a>
+        <a class="nav-cta" href="#request">Request Service ↗</a>
       </nav>
+
     </div>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-overlay"></div>
+
       <div class="container hero-content">
         <p class="eyebrow light">RESTORATION • REPAIR • RECOVERY</p>
-        <h1>When your property needs care, <em>we’re here to help.</em></h1>
-        <p class="hero-copy">Practical restoration and property repair support for water damage, flooding, cleanup, and more.</p>
+
+        <h1>
+          When your property needs care,
+          <em>we’re here to help.</em>
+        </h1>
+
+        <p class="hero-copy">
+          Professional property restoration and repair support for water damage,
+          flooding, fire damage, cleanup, and residential property repairs.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#request">Request a Service <span aria-hidden="true">→</span></a>
-          <a class="button button-ghost" href="#services">Explore Services</a>
+          <a class="button button-primary" href="#request">
+            Request a Service →
+          </a>
+          <a class="button button-ghost" href="#services">
+            Explore Services
+          </a>
         </div>
-        <div class="hero-note"><span class="status-dot"></span> Tell us what happened. We’ll review your request and contact you.</div>
+
+        <div class="hero-note">
+          <span class="status-dot"></span>
+          Tell us what happened. We'll review your request and contact you.
+        </div>
       </div>
-      <div class="hero-side-label">PROPERTY RESTORATION & RECOVERY</div>
+
+      <div class="hero-side-label">
+        PROPERTY RESTORATION & RECOVERY
+      </div>
     </section>
 
-    <section class="trust-strip" aria-label="Service commitments">
+    <!-- TRUST -->
+    <section class="trust-strip">
       <div class="container trust-grid">
-        <div><span class="trust-icon">01</span><span><strong>Clear communication</strong><small>Know what happens next</small></span></div>
-        <div><span class="trust-icon">02</span><span><strong>Customer focused</strong><small>Support built around your needs</small></span></div>
-        <div><span class="trust-icon">03</span><span><strong>One simple request</strong><small>Share your project details online</small></span></div>
+
+        <div>
+          <span class="trust-icon">01</span>
+          <span>
+            <strong>Clear communication</strong>
+            <small>Know what happens next</small>
+          </span>
+        </div>
+
+        <div>
+          <span class="trust-icon">02</span>
+          <span>
+            <strong>Customer focused</strong>
+            <small>Support built around your needs</small>
+          </span>
+        </div>
+
+        <div>
+          <span class="trust-icon">03</span>
+          <span>
+            <strong>Easy service requests</strong>
+            <small>Share your project details online</small>
+          </span>
+        </div>
+
       </div>
     </section>
 
+    <!-- SERVICES -->
     <section class="section services-section" id="services">
       <div class="container">
+
         <div class="section-intro">
-          <div><p class="eyebrow">WHAT WE CAN HELP WITH</p><h2>Restoration services<br><em>for your property.</em></h2></div>
-          <p class="intro-copy">From unexpected water issues to property repairs, tell us what you’re dealing with and submit a service request for review.</p>
+          <div>
+            <p class="eyebrow">WHAT WE CAN HELP WITH</p>
+            <h2>Restoration services<br><em>for your property.</em></h2>
+          </div>
+
+          <p class="intro-copy">
+            From unexpected water issues to property repairs, tell us what
+            you're dealing with and submit a service request.
+          </p>
         </div>
+
         <div class="service-grid">
-          <article class="service-card"><div class="service-number">01</div><div class="service-symbol">⌁</div><h3>Water Damage</h3><p>Support for water intrusion, leaks, moisture issues, and affected interior spaces.</p><a href="#request">Request help <span>↗</span></a></article>
-          <article class="service-card featured"><div class="service-number">02</div><div class="service-symbol">≈</div><h3>Flood Damage</h3><p>Tell us about basement flooding, standing water, or other water-related property damage.</p><a href="#request">Request help <span>↗</span></a></article>
-          <article class="service-card"><div class="service-number">03</div><div class="service-symbol">✳</div><h3>Fire & Smoke</h3><p>Describe fire, smoke, or soot-related damage and the areas of your property affected.</p><a href="#request">Request help <span>↗</span></a></article>
-          <article class="service-card"><div class="service-number">04</div><div class="service-symbol">⌂</div><h3>Home Repairs</h3><p>General residential repair and improvement requests for interior or exterior spaces.</p><a href="#request">Request help <span>↗</span></a></article>
-          <article class="service-card"><div class="service-number">05</div><div class="service-symbol">▦</div><h3>Structural Restoration</h3><p>Share details about damaged walls, ceilings, flooring, or other building components.</p><a href="#request">Request help <span>↗</span></a></article>
-          <article class="service-card"><div class="service-number">06</div><div class="service-symbol">✧</div><h3>Cleanup Services</h3><p>Request cleanup support and explain the condition and size of the affected area.</p><a href="#request">Request help <span>↗</span></a></article>
+
+          <article class="service-card">
+            <div class="service-number">01</div>
+            <img class="service-photo"
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+              alt="Residential interior">
+            <h3>Water Damage</h3>
+            <p>Support for water intrusion, leaks, moisture issues, and affected interior spaces.</p>
+            <a href="#request">Request help ↗</a>
+          </article>
+
+          <article class="service-card featured">
+            <div class="service-number">02</div>
+            <img class="service-photo"
+              src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=85"
+              alt="Residential property interior">
+            <h3>Flood Damage</h3>
+            <p>Tell us about basement flooding, standing water, or other water-related property damage.</p>
+            <a href="#request">Request help ↗</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">03</div>
+            <img class="service-photo"
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+              alt="Restored home interior">
+            <h3>Fire & Smoke</h3>
+            <p>Describe fire, smoke, or soot-related damage and the areas of your property affected.</p>
+            <a href="#request">Request help ↗</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">04</div>
+            <img class="service-photo"
+              src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+              alt="Home renovation">
+            <h3>Home Repairs</h3>
+            <p>General residential repair and improvement requests for interior or exterior spaces.</p>
+            <a href="#request">Request help ↗</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">05</div>
+            <img class="service-photo"
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+              alt="Residential property">
+            <h3>Structural Restoration</h3>
+            <p>Share details about damaged walls, ceilings, flooring, or other building components.</p>
+            <a href="#request">Request help ↗</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">06</div>
+            <img class="service-photo"
+              src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85"
+              alt="Clean renovated residential space">
+            <h3>Cleanup Services</h3>
+            <p>Request cleanup support and explain the condition and size of the affected area.</p>
+            <a href="#request">Request help ↗</a>
+          </article>
+
         </div>
-        <p class="fine-print">Service availability, scope, licensing, and emergency response depend on the actual business and service area. Please confirm these details before publishing.</p>
+
+        <p class="fine-print">
+          Service availability, scope, licensing, and emergency response depend
+          on the actual business and service area.
+        </p>
+
       </div>
     </section>
 
+    <!-- ABOUT -->
     <section class="section about-section" id="about">
       <div class="container about-layout">
+
         <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Bright, restored residential interior" loading="lazy">
-          <div class="image-caption"><span>PROPERTY CARE</span><strong>Helping you move forward.</strong></div>
+          <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+            alt="Restored residential interior"
+            loading="lazy">
+
+          <div class="image-caption">
+            <span>PROPERTY CARE</span>
+            <strong>Helping you move forward.</strong>
+          </div>
         </div>
+
         <div class="about-content">
           <p class="eyebrow">A BETTER WAY TO GET STARTED</p>
-          <h2>Every property issue<br>deserves a <em>clear next step.</em></h2>
-          <p class="body-copy">Property damage can be stressful. Our goal is to make it easier to explain what happened and request the help you need.</p>
-          <p class="body-copy">Use the form to share your contact details, property address, service type, and a description of the issue. Your request can be reviewed and followed up with you.</p>
+
+          <h2>
+            Every property issue<br>
+            deserves a <em>clear next step.</em>
+          </h2>
+
+          <p class="body-copy">
+            Property damage can be stressful. Our goal is to make it easier
+            to explain what happened and request the help you need.
+          </p>
+
+          <p class="body-copy">
+            Use the form to share your contact details, property address,
+            service type, and a description of the issue.
+          </p>
+
           <ul class="check-list">
             <li><span>✓</span> Simple online service request</li>
             <li><span>✓</span> Details organized in one place</li>
             <li><span>✓</span> Preferred contact method included</li>
           </ul>
-          <a class="text-link" href="#request">Tell us about your project <span>→</span></a>
+
+          <a class="text-link" href="#request">
+            Tell us about your project →
+          </a>
         </div>
+
       </div>
     </section>
 
+    <!-- PROCESS -->
     <section class="process-section section" id="process">
       <div class="container">
+
         <div class="section-intro">
-          <div><p class="eyebrow">HOW IT WORKS</p><h2>A straightforward<br><em>request process.</em></h2></div>
-          <p class="intro-copy">Send the important details once. The team can then review your request and follow up using your preferred contact method.</p>
+          <div>
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>A straightforward<br><em>request process.</em></h2>
+          </div>
+
+          <p class="intro-copy">
+            Send the important details once. The team can then review your
+            request and follow up using your preferred contact method.
+          </p>
         </div>
+
         <div class="process-grid">
-          <div class="process-step"><span>01</span><h3>Tell us what happened</h3><p>Choose a service and describe the property issue.</p></div>
-          <div class="process-step"><span>02</span><h3>Submit your details</h3><p>Provide your name, phone, email, and property address.</p></div>
-          <div class="process-step"><span>03</span><h3>We review your request</h3><p>Your request is saved and an email notification can be sent when configured.</p></div>
+
+          <div class="process-step">
+            <span>01</span>
+            <h3>Tell us what happened</h3>
+            <p>Choose a service and describe the property issue.</p>
+          </div>
+
+          <div class="process-step">
+            <span>02</span>
+            <h3>Submit your details</h3>
+            <p>Provide your name, phone, email, and property address.</p>
+          </div>
+
+          <div class="process-step">
+            <span>03</span>
+            <h3>We review your request</h3>
+            <p>Your request is saved and an email notification can be sent when configured.</p>
+          </div>
+
         </div>
       </div>
     </section>
 
+    <!-- CALL TO ACTION -->
     <section class="emergency-band">
       <div class="container emergency-inner">
-        <div><p class="eyebrow light">PROPERTY DAMAGE?</p><h2>Start with a service request.</h2><p>For immediate danger, call your local emergency services or the appropriate utility provider.</p></div>
-        <a class="button button-light" href="#request">Request Service <span>→</span></a>
+
+        <div>
+          <p class="eyebrow light">PROPERTY DAMAGE?</p>
+          <h2>Start with a service request.</h2>
+          <p>
+            For immediate danger, call your local emergency services or
+            appropriate utility provider.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button button-light" href="#request">
+            Request Service →
+          </a>
+          <a class="call-button" href="tel:61712345678">
+            ☎ Call Now
+          </a>
+        </div>
+
       </div>
     </section>
 
+    <!-- GALLERY -->
     <section class="section gallery-section" id="gallery">
       <div class="container">
+
         <div class="section-intro">
-          <div><p class="eyebrow">PROPERTY & PROJECTS</p><h2>Care for the spaces<br><em>that matter.</em></h2></div>
-          <p class="intro-copy">Use this gallery for approved photos of your own projects, services, and team. The current images are temporary examples.</p>
+          <div>
+            <p class="eyebrow">PROPERTY & PROJECTS</p>
+            <h2>Care for the spaces<br><em>that matter.</em></h2>
+          </div>
+
+          <p class="intro-copy">
+            Explore residential interiors, property improvements, and
+            restoration-related spaces.
+          </p>
         </div>
+
         <div class="gallery-grid">
-          <figure class="gallery-large"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85" alt="Residential living space" loading="lazy"><figcaption>Residential interiors</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="House exterior" loading="lazy"><figcaption>Property exteriors</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Renovated interior" loading="lazy"><figcaption>Interior spaces</figcaption></figure>
+
+          <figure class="gallery-large">
+            <img
+              src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85"
+              alt="Residential living space"
+              loading="lazy">
+            <figcaption>Residential interiors</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+              alt="House exterior"
+              loading="lazy">
+            <figcaption>Property exteriors</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85"
+              alt="Renovated interior"
+              loading="lazy">
+            <figcaption>Interior spaces</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+              alt="Modern residential living area"
+              loading="lazy">
+            <figcaption>Property restoration</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+              alt="Bright residential interior"
+              loading="lazy">
+            <figcaption>Residential projects</figcaption>
+          </figure>
+
         </div>
       </div>
     </section>
 
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">CONTACT US</p>
+            <h2>We're ready to<br><em>hear from you.</em></h2>
+          </div>
+          <p class="intro-copy">
+            Have a question or need help with a property issue?
+            Contact us or send a service request.
+          </p>
+        </div>
+
+        <div class="contact-details">
+          <div>
+            <strong>Phone</strong>
+            <p><a href="tel:61712345678">617-123-45678</a></p>
+          </div>
+          <div>
+            <strong>Service Requests</strong>
+            <p><a href="#request">Submit an online request →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REQUEST FORM -->
     <section class="request-section section" id="request">
       <div class="container request-layout">
+
         <div class="request-copy">
           <p class="eyebrow light">GET IN TOUCH</p>
-          <h2>Tell us what your<br><em>property needs.</em></h2>
-          <p>Complete the form and submit your request. Required fields are marked with an asterisk.</p>
-          <div class="request-promise"><span>✉</span><div><strong>One request. Organized details.</strong><small>Your submission is sent securely to the website’s request endpoint.</small></div></div>
-          <div class="request-promise"><span>⌖</span><div><strong>Property address included</strong><small>Help the team understand where the work is needed.</small></div></div>
-          <p class="small-disclaimer">Submitting this form does not confirm an appointment, guarantee availability, or create an emergency response service.</p>
+
+          <h2>
+            Tell us what your<br>
+            <em>property needs.</em>
+          </h2>
+
+          <p>
+            Complete the form and submit your request.
+            Required fields are marked with an asterisk.
+          </p>
+
+          <div class="request-promise">
+            <span>✉</span>
+            <div>
+              <strong>One request. Organized details.</strong>
+              <small>Your submission is sent to the website's request endpoint.</small>
+            </div>
+          </div>
+
+          <div class="request-promise">
+            <span>⌖</span>
+            <div>
+              <strong>Property address included</strong>
+              <small>Help the team understand where the work is needed.</small>
+            </div>
+          </div>
+
+          <div class="request-promise">
+            <span>☎</span>
+            <div>
+              <strong>Need to call?</strong>
+              <small>
+                <a href="tel:61712345678" style="color:inherit">
+                  617-123-45678
+                </a>
+              </small>
+            </div>
+          </div>
+
+          <p class="small-disclaimer">
+            Submitting this form does not confirm an appointment,
+            guarantee availability, or create an emergency response service.
+          </p>
         </div>
 
-        <form class="request-form" id="request-form" name="restoration-request" method="POST" action="/api/request" novalidate>
-          <div class="form-heading"><div><p class="eyebrow">SERVICE REQUEST</p><h3>Project details</h3></div><span class="required-note">* Required</span></div>
+        <form class="request-form"
+          id="request-form"
+          name="restoration-request"
+          method="POST"
+          action="/api/request"
+          novalidate>
+
+          <div class="form-heading">
+            <div>
+              <p class="eyebrow">SERVICE REQUEST</p>
+              <h3>Project details</h3>
+            </div>
+            <span class="required-note">* Required</span>
+          </div>
+
           <div class="form-grid">
-            <div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Your full name"></div>
-            <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="40" placeholder="(555) 555-5555"></div>
-            <div class="field full"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></div>
-            <div class="field"><label for="property_type">Property type</label><select id="property_type" name="property_type"><option value="">Select property type</option><option>House</option><option>Apartment</option><option>Condominium</option><option>Commercial</option><option>Other</option></select></div>
-            <div class="field"><label for="service">Service needed *</label><select id="service" name="service" required><option value="">Select a service</option><option>Water Damage</option><option>Flood Damage</option><option>Fire & Smoke Damage</option><option>Home Repairs</option><option>Structural Restoration</option><option>Cleanup Services</option><option>Other</option></select></div>
-            <div class="field full"><label for="address">Property address *</label><input id="address" name="address" type="text" autocomplete="street-address" required maxlength="300" placeholder="Street, city, state, ZIP"></div>
-            <div class="field"><label for="timeframe">When is service needed?</label><select id="timeframe" name="timeframe"><option value="">Select timeframe</option><option>Emergency</option><option>As soon as possible</option><option>Within 24–48 hours</option><option>This week</option><option>Flexible</option></select></div>
-            <div class="field"><label for="contact_preference">Preferred contact</label><select id="contact_preference" name="contact_preference"><option value="">Select preference</option><option>Phone</option><option>Email</option><option>Text message</option></select></div>
-            <div class="field full"><label for="message">Describe the issue</label><textarea id="message" name="message" rows="5" maxlength="5000" placeholder="Tell us what happened, which areas are affected, and any other helpful details."></textarea></div>
-            <div class="hp-field" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-            <div class="field full consent-field"><label class="consent-label"><input type="checkbox" id="consent" name="consent" required><span>I agree to be contacted about this service request. *</span></label></div>
-            <div class="field full"><button class="button button-primary submit-button" id="submit-button" type="submit">Submit Service Request <span>→</span></button><p class="form-status" id="form-status" role="status" aria-live="polite"></p><p class="form-privacy">Please do not submit passwords, payment card details, or other sensitive information.</p></div>
+
+            <div class="field">
+              <label for="name">Full name *</label>
+              <input id="name" name="name" type="text"
+                autocomplete="name" required maxlength="120"
+                placeholder="Your full name">
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number *</label>
+              <input id="phone" name="phone" type="tel"
+                autocomplete="tel" required maxlength="40"
+                placeholder="Your phone number">
+            </div>
+
+            <div class="field full">
+              <label for="email">Email address *</label>
+              <input id="email" name="email" type="email"
+                autocomplete="email" required maxlength="254"
+                placeholder="you@example.com">
+            </div>
+
+            <div class="field">
+              <label for="property_type">Property type</label>
+              <select id="property_type" name="property_type">
+                <option value="">Select property type</option>
+                <option>House</option>
+                <option>Apartment</option>
+                <option>Condominium</option>
+                <option>Commercial</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="service">Service needed *</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Water Damage</option>
+                <option>Flood Damage</option>
+                <option>Fire & Smoke Damage</option>
+                <option>Home Repairs</option>
+                <option>Structural Restoration</option>
+                <option>Cleanup Services</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="address">Property address *</label>
+              <input id="address" name="address" type="text"
+                autocomplete="street-address" required maxlength="300"
+                placeholder="Street, city, state, ZIP">
+            </div>
+
+            <div class="field">
+              <label for="timeframe">When is service needed?</label>
+              <select id="timeframe" name="timeframe">
+                <option value="">Select timeframe</option>
+                <option>Emergency</option>
+                <option>As soon as possible</option>
+                <option>Within 24–48 hours</option>
+                <option>This week</option>
+                <option>Flexible</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="contact_preference">Preferred contact</label>
+              <select id="contact_preference" name="contact_preference">
+                <option value="">Select preference</option>
+                <option>Phone</option>
+                <option>Email</option>
+                <option>Text message</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="message">Describe the issue</label>
+              <textarea id="message" name="message" rows="5"
+                maxlength="5000"
+                placeholder="Tell us what happened, which areas are affected, and any other helpful details."></textarea>
+            </div>
+
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text"
+                tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field full consent-field">
+              <label class="consent-label">
+                <input type="checkbox" id="consent" name="consent" required>
+                <span>I agree to be contacted about this service request. *</span>
+              </label>
+            </div>
+
+            <div class="field full">
+              <button class="button button-primary submit-button"
+                id="submit-button" type="submit">
+                Submit Service Request →
+              </button>
+
+              <p class="form-status" id="form-status"
+                role="status" aria-live="polite"></p>
+
+              <p class="form-privacy">
+                Please do not submit passwords, payment card details,
+                or other sensitive information.
+              </p>
+            </div>
+
           </div>
         </form>
+
       </div>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
+
     <div class="container footer-main">
-      <a class="brand footer-brand" href="#home"><span class="brand-mark">TR</span><span class="brand-name">TORONTO <strong>RESTORATION</strong><small>PROPERTY CARE & RECOVERY</small></span></a>
-      <div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#request">Request Service</a></div>
+
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark">TR</span>
+        <span class="brand-name">
+          TORONTO <strong>RESTORATION</strong>
+          <small>PROPERTY CARE & RECOVERY</small>
+        </span>
+      </a>
+
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#request">Request Service</a>
+        <a href="tel:61712345678">☎ 617-123-45678</a>
+      </div>
+
     </div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> Toronto Restoration. All rights reserved.</span><span>Property Restoration & Recovery</span></div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Toronto Restoration. All rights reserved.</span>
+      <span>Property Restoration & Recovery</span>
+    </div>
+
   </footer>
+
 </body>
 </html>
